@@ -1,0 +1,16 @@
+packages:
+  "framer-motion": "For premium smooth entry animations, hover effects, and scroll reveals"
+  "clsx": "For conditional class merging"
+  "tailwind-merge": "For merging tailwind classes safely"
+
+images:
+  - path: "artifacts/autoprompt-ai/public/images/hero-bg.png"
+    description: "Abstract futuristic dark background with subtle glowing cyan and deep blue neural network nodes and data streams, very dark and premium"
+    aspect_ratio: "16:9"
+  - path: "artifacts/autoprompt-ai/public/images/avatar.png"
+    description: "Abstract professional glowing 3D stylized human avatar silhouette in deep blue and cyan lighting, dark background"
+    aspect_ratio: "1:1"
+
+notes:
+  - This is a pure static frontend site, no backend API needed.
+  - The Cal.com script will be injected client-side to trigger the booking popup.

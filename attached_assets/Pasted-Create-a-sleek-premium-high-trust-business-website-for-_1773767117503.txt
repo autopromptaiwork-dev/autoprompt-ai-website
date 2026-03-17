@@ -1,0 +1,279 @@
+Create a sleek, premium, high-trust business website for an AI automation agency called **AutoPrompt AI**.
+
+The website must feel like a modern AI startup or high-end SaaS company. The design should communicate intelligence, reliability, advanced technical capability, and premium professionalism suitable for attracting high-value clients.
+
+The website must feel futuristic but minimal. Avoid clutter, template aesthetics, or anything that looks like a generic freelancer website.
+
+---
+
+DESIGN STYLE
+
+â€¢ Dark modern interface with deep gradients
+â€¢ Clean minimal layout with generous spacing
+â€¢ Premium SaaS aesthetic similar to advanced AI startups
+â€¢ Elegant modern typography (Inter, Satoshi, or similar)
+â€¢ Strong visual hierarchy and clean layout grid
+â€¢ Smooth micro-interactions across the entire website
+â€¢ Subtle 3D elements and floating interface components
+â€¢ Cursor hover animations where elements slightly float or lift
+â€¢ Soft glowing gradients around important elements
+â€¢ Glassmorphism panels and smooth UI depth
+â€¢ Smooth section transitions and motion effects
+â€¢ Parallax background elements for depth
+â€¢ Responsive layout for desktop, tablet, and mobile
+
+Use the **brand colors from the provided logo** as the main accent color. Build gradients and highlights around these colors so the website visually aligns perfectly with the brand identity.
+
+The overall visual impression must feel **premium, intelligent, futuristic, and trustworthy**.
+
+---
+
+HERO SECTION
+
+Create a powerful hero section that immediately communicates authority and value.
+
+Headline example style:
+
+â€œAI Automation Systems That Work While You Focus on Growth.â€
+
+Subheadline:
+
+AutoPrompt AI designs intelligent automation systems, AI chatbots, and smart digital workflows that help businesses eliminate repetitive tasks, increase efficiency, and scale operations.
+
+Include two primary buttons:
+
+â€¢ Explore Systems
+â€¢ Book a Strategy Call
+
+The **Book a Strategy Call** button must trigger an embedded scheduling popup using Cal.com integration.
+
+Hero visual:
+
+Include subtle animated 3D elements such as floating workflow nodes, automation diagrams, or abstract AI system visuals.
+
+UI elements in the hero area should gently float or react to cursor movement.
+
+The hero must feel modern, confident, and premium.
+
+---
+
+SERVICES SECTION
+
+Create three premium service cards with subtle hover animations.
+
+Service cards must slightly lift and glow when the cursor hovers over them.
+
+Services:
+
+AI Automation Systems
+Custom automation solutions that remove repetitive tasks and streamline business operations.
+
+Intelligent AI Chatbots
+Human-like AI assistants for websites and customer communication.
+
+Smart Digital Workflows
+AI-powered workflows that connect tools, data, and processes into efficient systems.
+
+Each service card must include:
+
+â€¢ subtle floating hover effect
+â€¢ glowing gradient border on hover
+â€¢ minimal futuristic icons
+â€¢ clean concise text
+
+Below the services section include a clear call-to-action:
+
+Headline:
+â€œReady to automate your workflow?â€
+
+Button:
+Book a Strategy Call
+
+This button should open the Cal.com scheduling interface.
+
+---
+
+AUTOMATION ECOSYSTEM SECTION
+
+Create a visually impressive section titled:
+
+â€œHow Our Automation Systems Workâ€
+
+Include a short explanation:
+
+AutoPrompt AI designs intelligent workflows that connect business tools, data, and AI into seamless automation systems.
+
+Below this text, create a horizontal automation pipeline visualization.
+
+The pipeline should visually show tools connected with glowing animated lines representing workflow automation.
+
+Example pipeline structure:
+
+Google Forms â†’ Google Sheets â†’ Make Automation â†’ Claude AI â†’ PDF Generation â†’ Email / WhatsApp
+
+Each tool should be represented by a clean modern icon.
+
+Interaction behavior:
+
+When the cursor hovers over a tool icon:
+
+â€¢ the icon slightly lifts or floats
+â€¢ a small popup panel appears above the icon
+â€¢ the popup briefly explains the role of that tool
+
+Example hover descriptions:
+
+Google Forms
+Lead capture and structured data collection.
+
+Google Sheets
+Organized data processing and workflow input.
+
+Make Automation
+Automation engine connecting business tools and processes.
+
+Claude AI
+AI reasoning and intelligent content generation.
+
+PDF Generation
+Automatic creation of structured documents.
+
+WhatsApp / Email
+Instant delivery of outputs to clients.
+
+The automation pipeline should feel alive but minimal. Avoid chaotic animations.
+
+The animation should subtly communicate system intelligence and technical expertise.
+
+---
+
+SYSTEMS / PROJECTS SECTION
+
+Title:
+
+â€œSystems We Buildâ€
+
+Showcase example automation systems built by AutoPrompt AI using premium cards.
+
+Cards should include subtle depth and hover movement.
+
+Example systems:
+
+AI Quotation Generator
+Customer submits form â†’ system processes data â†’ branded quotation PDF generated automatically â†’ delivered to client.
+
+AI Lead Capture System
+Smart lead collection system that captures customer information and triggers automated responses.
+
+AI Customer Chatbot
+Conversational AI assistant that answers questions and improves customer support efficiency.
+
+Below this section include another call-to-action:
+
+â€œDiscuss Your Automation Projectâ€
+
+Button:
+Schedule a Call
+
+The button must open the embedded Cal.com booking popup.
+
+---
+
+AUTOMATION THINKING SECTION
+
+Create a thoughtful section highlighting the philosophy behind the systems.
+
+Example message:
+
+Automation should remove friction from business operations.
+
+AutoPrompt AI focuses on designing intelligent systems that allow businesses to focus on growth rather than repetitive tasks.
+
+This section should be minimal, elegant, and calm.
+
+---
+
+FOUNDER SECTION
+
+Include a clean professional founder profile.
+
+Founder:
+
+Shaik Kamila Parveen
+
+Short description:
+
+AI automation builder focused on creating practical automation systems and intelligent workflows that solve real business problems.
+
+Design must remain minimal and professional.
+
+---
+
+TRUST & PROFESSIONAL CREDIBILITY
+
+Add subtle trust indicators across the website.
+
+Elements may include:
+
+â€¢ professional system design
+â€¢ real automation workflow visuals
+â€¢ focus on practical AI implementation
+â€¢ emphasis on reliability and intelligent engineering
+
+Avoid exaggerated marketing claims.
+
+---
+
+CONTACT SECTION
+
+Create a professional contact area designed to encourage inquiries.
+
+Include:
+
+â€¢ Email contact: [autopromptaiwork@gmail.com](mailto:autopromptaiwork@gmail.com)
+â€¢ LinkedIn profile link
+â€¢ Simple contact form
+â€¢ Direct button to schedule a call
+
+Add a booking block embedded using Cal.com so visitors can directly schedule a consultation without leaving the website.
+
+Example call description:
+
+Automation Strategy Call â€” 30 minutes
+
+Purpose:
+
+Discuss business workflows
+Identify automation opportunities
+Outline potential AI system solutions
+
+The calendar must appear as a clean embedded scheduler or modal popup.
+
+---
+
+INTERACTION DESIGN
+
+Across the entire website ensure:
+
+â€¢ smooth hover animations on buttons and cards
+â€¢ subtle floating effects on interactive elements
+â€¢ glowing gradient borders on hover
+â€¢ micro-animations for polish
+â€¢ gentle cursor-based UI movement
+â€¢ soft shadows and depth layers
+â€¢ subtle animated gradients
+
+Avoid excessive motion. Animations must feel elegant and intelligent, not playful or chaotic.
+
+---
+
+FINAL DESIGN GOAL
+
+The finished website must feel like a premium AI startup platform capable of attracting high-value clients and showcasing intelligent automation systems.
+
+The visual impression should communicate:
+
+advanced technology
+professional reliability
+clean engineering mindset
+premium digital craftsmanship
