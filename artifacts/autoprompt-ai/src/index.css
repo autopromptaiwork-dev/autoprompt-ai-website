@@ -179,6 +179,36 @@
   box-shadow: 0 0 40px -10px rgba(0, 229, 255, 0.3);
 }
 
+/* Logo tri-color gradient border on hover */
+.logo-tri-hover {
+  border: 1.5px solid transparent;
+  background-clip: padding-box;
+  position: relative;
+  transition: box-shadow 0.35s ease, transform 0.3s ease;
+}
+.logo-tri-hover::before {
+  content: '';
+  position: absolute;
+  inset: -1.5px;
+  border-radius: inherit;
+  padding: 1.5px;
+  background: linear-gradient(135deg, #00E5FF, #0096C7, #2563EB);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+  z-index: 1;
+}
+.logo-tri-hover:hover::before {
+  opacity: 1;
+}
+.logo-tri-hover:hover {
+  box-shadow: 0 0 35px -8px rgba(0, 229, 255, 0.35), 0 0 60px -20px rgba(37, 99, 235, 0.3);
+  transform: translateY(-4px);
+}
+
 .animate-pulse-slow {
   animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
 }

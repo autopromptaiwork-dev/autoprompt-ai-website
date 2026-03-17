@@ -66,7 +66,7 @@ export function Systems() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: idx * 0.1 }}
-              className="glass-panel rounded-2xl p-8 hover:border-white/20 transition-all duration-300 flex flex-col h-full"
+              className="glass-panel logo-tri-hover rounded-2xl p-8 flex flex-col h-full"
             >
               <div className="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center mb-6">
                 {system.icon}

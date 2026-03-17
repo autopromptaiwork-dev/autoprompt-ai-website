@@ -54,7 +54,7 @@ export function Services() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1, duration: 0.5 }}
-              className="group relative glass-panel rounded-2xl p-8 hover:-translate-y-2 transition-all duration-300 hover:shadow-[0_0_40px_-10px_rgba(0,229,255,0.15)] hover:border-cyan-500/30 overflow-hidden"
+              className="group relative glass-panel logo-tri-hover rounded-2xl p-8 overflow-hidden"
             >
               <div className={`absolute top-0 right-0 w-64 h-64 bg-gradient-to-bl ${service.gradient} rounded-full blur-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-500`}></div>
               

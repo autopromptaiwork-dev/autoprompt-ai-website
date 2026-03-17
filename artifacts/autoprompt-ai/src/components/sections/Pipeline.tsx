@@ -53,7 +53,7 @@ export function Pipeline() {
                   <div className="lg:hidden absolute top-full left-1/2 w-[2px] h-8 bg-white/10 -translate-x-1/2"></div>
                 )}
 
-                <div className="relative glass-panel w-20 h-20 rounded-2xl flex items-center justify-center border-white/10 hover:border-cyan-400/50 hover:shadow-[0_0_30px_-5px_rgba(0,229,255,0.4)] transition-all duration-300 hover:-translate-y-2 cursor-default bg-background z-10">
+                <div className="relative glass-panel logo-tri-hover w-20 h-20 rounded-2xl flex items-center justify-center cursor-default bg-background z-10">
                   <div className={`${node.color}`}>
                     {node.icon}
                   </div>
