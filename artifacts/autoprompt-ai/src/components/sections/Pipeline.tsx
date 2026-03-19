@@ -32,14 +32,13 @@ const GoogleSheetsIcon = () => (
 
 const MakeIcon = () => (
   <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-10 h-10">
-    <rect width="48" height="48" rx="8" fill="#6D00CC"/>
-    <circle cx="24" cy="24" r="10" stroke="white" strokeWidth="2" fill="none"/>
-    <circle cx="24" cy="14" r="3" fill="white"/>
-    <circle cx="32.66" cy="29" r="3" fill="white"/>
-    <circle cx="15.34" cy="29" r="3" fill="white"/>
-    <line x1="24" y1="17" x2="31" y2="27" stroke="white" strokeWidth="1.5"/>
-    <line x1="24" y1="17" x2="17" y2="27" stroke="white" strokeWidth="1.5"/>
-    <line x1="17" y1="29" x2="31" y2="29" stroke="white" strokeWidth="1.5"/>
+    <rect width="48" height="48" rx="8" fill="#1a0030"/>
+    {/* Three tilted bars — Make's actual logo */}
+    <g transform="rotate(-18, 24, 24)">
+      <rect x="7" y="12" width="8" height="26" rx="2.5" fill="#FF40FF"/>
+      <rect x="20" y="12" width="8" height="26" rx="2.5" fill="#9B30FF"/>
+      <rect x="33" y="12" width="8" height="26" rx="2.5" fill="#5B00CC"/>
+    </g>
   </svg>
 );
 
@@ -93,10 +92,10 @@ const STEPS = [
   },
   {
     id: 3,
-    label: "Make.com",
+    label: "Make",
     sublabel: "Automation triggered",
     icon: <MakeIcon />,
-    accent: "#6D00CC",
+    accent: "#9B30FF",
     stepLabel: "Automate",
   },
   {
