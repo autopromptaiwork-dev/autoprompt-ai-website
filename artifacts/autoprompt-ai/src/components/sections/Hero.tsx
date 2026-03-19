@@ -31,14 +31,22 @@ export function Hero() {
 
       {/* Ambient blobs */}
       <div className="absolute inset-0 z-0 overflow-hidden pointer-events-none">
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-cyan-500/8 rounded-full blur-3xl animate-pulse" style={{ animationDuration: "6s" }} />
-        <div className="absolute bottom-1/4 right-1/3 w-80 h-80 bg-blue-600/10 rounded-full blur-3xl animate-pulse" style={{ animationDuration: "9s", animationDelay: "2s" }} />
-        <div className="absolute top-1/2 right-1/4 w-64 h-64 bg-indigo-500/8 rounded-full blur-3xl animate-pulse" style={{ animationDuration: "7s", animationDelay: "1s" }} />
+        <div
+          className="absolute top-1/4 left-1/4 w-96 h-96 bg-cyan-500/8 rounded-full blur-3xl animate-pulse"
+          style={{ animationDuration: "6s" }}
+        />
+        <div
+          className="absolute bottom-1/4 right-1/3 w-80 h-80 bg-blue-600/10 rounded-full blur-3xl animate-pulse"
+          style={{ animationDuration: "9s", animationDelay: "2s" }}
+        />
+        <div
+          className="absolute top-1/2 right-1/4 w-64 h-64 bg-indigo-500/8 rounded-full blur-3xl animate-pulse"
+          style={{ animationDuration: "7s", animationDelay: "1s" }}
+        />
       </div>
 
       {/* Main content - split layout */}
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-0 py-12">
-
         {/* Left: Text */}
         <div className="flex-1 flex flex-col items-center lg:items-start text-center lg:text-left max-w-2xl">
           <motion.div
@@ -48,7 +56,9 @@ export function Hero() {
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-panel border-cyan-500/30 mb-8"
           >
             <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse" />
-            <span className="text-sm font-medium text-cyan-100">Premium AI Automation Agency</span>
+            <span className="text-sm font-medium text-cyan-100">
+              Premium AI Automation Agency
+            </span>
           </motion.div>
 
           <motion.h1
@@ -57,7 +67,7 @@ export function Hero() {
             transition={{ duration: 0.65, delay: 0.1 }}
             className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-display font-bold text-white leading-tight tracking-tight mb-6"
           >
-            AI Automation Systems That Work{" "}
+            AI Systems That Run Your Business{" "}
             <span className="text-gradient">While You Focus on Growth</span>
           </motion.h1>
 
@@ -67,7 +77,8 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-lg sm:text-xl text-muted-foreground max-w-xl mb-10 leading-relaxed"
           >
-            We build intelligent digital workflows and AI chatbots that eliminate repetitive tasks, streamline operations, and turn your business into a scalable machine.
+            We design automation systems that eliminate manual work, streamline
+            operations, and help your business scale without extra effort.
           </motion.p>
 
           <motion.div
@@ -90,7 +101,10 @@ export function Hero() {
               className="w-full sm:w-auto px-8 py-4 rounded-xl font-semibold glass-panel text-white hover:bg-white/5 hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2 group"
             >
               Explore Systems
-              <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
+              <ArrowRight
+                size={20}
+                className="group-hover:translate-x-1 transition-transform"
+              />
             </button>
           </motion.div>
 
@@ -106,8 +120,13 @@ export function Hero() {
               { value: "24/7", label: "Automated ops" },
               { value: "0", label: "Repetitive tasks" },
             ].map((stat) => (
-              <div key={stat.label} className="flex flex-col items-center lg:items-start">
-                <span className="text-xl font-display font-bold text-gradient">{stat.value}</span>
+              <div
+                key={stat.label}
+                className="flex flex-col items-center lg:items-start"
+              >
+                <span className="text-xl font-display font-bold text-gradient">
+                  {stat.value}
+                </span>
                 <span className="text-xs">{stat.label}</span>
               </div>
             ))}
@@ -123,7 +142,10 @@ export function Hero() {
         >
           {/* Glow base behind canvas */}
           <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-            <div className="w-72 h-72 rounded-full bg-cyan-500/10 blur-3xl animate-pulse" style={{ animationDuration: "4s" }} />
+            <div
+              className="w-72 h-72 rounded-full bg-cyan-500/10 blur-3xl animate-pulse"
+              style={{ animationDuration: "4s" }}
+            />
           </div>
 
           <Suspense fallback={<BotFallback />}>
@@ -142,7 +164,12 @@ export function Hero() {
 
           <motion.div
             animate={{ y: [0, 6, 0] }}
-            transition={{ repeat: Infinity, duration: 3.5, ease: "easeInOut", delay: 0.5 }}
+            transition={{
+              repeat: Infinity,
+              duration: 3.5,
+              ease: "easeInOut",
+              delay: 0.5,
+            }}
             className="absolute bottom-16 left-2 lg:left-0 glass-panel px-3 py-2 rounded-xl border-blue-500/20 text-xs font-medium text-blue-300 pointer-events-none hidden sm:flex items-center gap-2"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-blue-400 animate-pulse" />
@@ -151,7 +178,12 @@ export function Hero() {
 
           <motion.div
             animate={{ y: [0, -5, 0] }}
-            transition={{ repeat: Infinity, duration: 4, ease: "easeInOut", delay: 1 }}
+            transition={{
+              repeat: Infinity,
+              duration: 4,
+              ease: "easeInOut",
+              delay: 1,
+            }}
             className="absolute top-1/2 right-0 lg:-right-4 glass-panel px-3 py-2 rounded-xl border-indigo-500/20 text-xs font-medium text-indigo-300 pointer-events-none hidden sm:flex items-center gap-2"
           >
             <span className="w-1.5 h-1.5 rounded-full bg-indigo-400 animate-pulse" />
@@ -167,7 +199,9 @@ export function Hero() {
         transition={{ delay: 1.2, duration: 1 }}
         className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2"
       >
-        <span className="text-xs text-muted-foreground uppercase tracking-widest font-medium">Scroll</span>
+        <span className="text-xs text-muted-foreground uppercase tracking-widest font-medium">
+          Scroll
+        </span>
         <div className="w-[1px] h-10 bg-gradient-to-b from-cyan-500/60 to-transparent" />
       </motion.div>
     </section>
